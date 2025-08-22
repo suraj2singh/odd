@@ -1,0 +1,12 @@
+importjava.util.*;
+public class main {
+public static void main(string[]args)
+{
+scanner sc = new
+scanner(system.in);
+system.out.println("Enter the metre value:");
+double meter = sc.next Double();
+double foot = meter 10.305;
+system.out.println("meter in foot is:"+foot)
+}
+}
